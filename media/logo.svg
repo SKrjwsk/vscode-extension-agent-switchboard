@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Agent Switchboard logo">
-  <rect width="128" height="128" rx="24" fill="#0f1b2d"/>
+  <rect width="128" height="128" rx="24" fill="#1a1a1a"/>
   <g fill="none" stroke-width="4.5" stroke-linecap="round">
-    <path d="M32 53 C64 53 64 76 96 76" stroke="#e3b341"/>
-    <path d="M32 76 C64 76 64 53 96 53" stroke="#9d9468"/>
-    <path d="M32 30 H96" stroke="#3fb950"/>
-    <path d="M32 99 H96" stroke="#f85149"/>
+    <path d="M32 53 C64 53 64 76 96 76" stroke="#c0c0c0"/>
+    <path d="M32 76 C64 76 64 53 96 53" stroke="#9b9b9b"/>
+    <path d="M32 30 H96" stroke="#e0e0e0"/>
+    <path d="M32 99 H96" stroke="#6e6e6e"/>
   </g>
-  <g fill="#0f1b2d" stroke="#9fb3c8" stroke-width="3">
+  <g fill="#1a1a1a" stroke="#8a8a8a" stroke-width="3">
     <circle cx="96" cy="30" r="7"/>
     <circle cx="96" cy="53" r="7"/>
     <circle cx="96" cy="76" r="7"/>
     <circle cx="96" cy="99" r="7"/>
   </g>
-  <circle cx="32" cy="30" r="8.5" fill="#3fb950"/>
-  <circle cx="32" cy="53" r="8.5" fill="#e3b341"/>
-  <circle cx="32" cy="76" r="8.5" fill="#9d9468"/>
-  <circle cx="32" cy="99" r="8.5" fill="#f85149"/>
+  <circle cx="32" cy="30" r="8.5" fill="#e0e0e0"/>
+  <circle cx="32" cy="53" r="8.5" fill="#c0c0c0"/>
+  <circle cx="32" cy="76" r="8.5" fill="#9b9b9b"/>
+  <circle cx="32" cy="99" r="8.5" fill="#6e6e6e"/>
 </svg>
