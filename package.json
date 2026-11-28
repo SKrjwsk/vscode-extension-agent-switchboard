@@ -8,12 +8,12 @@
   "icon": "media/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SKrjwsk/vscode-agent-switchboard.git"
+    "url": "https://github.com/SKrjwsk/vscode-extension-agent-switchboard.git"
   },
   "bugs": {
-    "url": "https://github.com/SKrjwsk/vscode-agent-switchboard/issues"
+    "url": "https://github.com/SKrjwsk/vscode-extension-agent-switchboard/issues"
   },
-  "homepage": "https://github.com/SKrjwsk/vscode-agent-switchboard#readme",
+  "homepage": "https://github.com/SKrjwsk/vscode-extension-agent-switchboard#readme",
   "categories": [
     "AI",
     "Other"

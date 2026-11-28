@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SKrjwsk/vscode-agent-switchboard/raw/HEAD/assets/logo-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SKrjwsk/vscode-extension-agent-switchboard/raw/HEAD/assets/logo-dark.png">
   <img src="assets/logo-light.png" alt="Agent Switchboard logo" width="72">
 </picture>
 
@@ -7,8 +7,8 @@
 
 **A free (MIT), local session manager for Claude Code in VS Code: running and past sessions in one panel, read-only, with no hooks and no dependencies.**
 
-[![CI](https://github.com/SKrjwsk/vscode-agent-switchboard/actions/workflows/ci.yml/badge.svg)](https://github.com/SKrjwsk/vscode-agent-switchboard/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/SKrjwsk/vscode-agent-switchboard)](https://github.com/SKrjwsk/vscode-agent-switchboard/releases)
+[![CI](https://github.com/SKrjwsk/vscode-extension-agent-switchboard/actions/workflows/ci.yml/badge.svg)](https://github.com/SKrjwsk/vscode-extension-agent-switchboard/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/SKrjwsk/vscode-extension-agent-switchboard)](https://github.com/SKrjwsk/vscode-extension-agent-switchboard/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## Why
@@ -25,7 +25,7 @@ Agent Switchboard shows every session in one panel, colored by what it is doing,
 
 ## Install
 
-**1. Install the ready-made file.** Download [`agent-switchboard-0.1.2.vsix`](https://github.com/SKrjwsk/vscode-agent-switchboard/raw/master/agent-switchboard-0.1.2.vsix) from this repository and run:
+**1. Install the ready-made file.** Download [`agent-switchboard-0.1.2.vsix`](https://github.com/SKrjwsk/vscode-extension-agent-switchboard/raw/master/agent-switchboard-0.1.2.vsix) from this repository and run:
 
 ```bash
 code --install-extension agent-switchboard-0.1.2.vsix
@@ -39,7 +39,7 @@ npm run package
 code --install-extension agent-switchboard-0.1.2.vsix
 ```
 
-Or paste this to your agent: *Install the VS Code extension from `https://github.com/SKrjwsk/vscode-agent-switchboard`: download `agent-switchboard-0.1.2.vsix` from the repository, install it with `code --install-extension`, then tell me to run Developer: Reload Window.*
+Or paste this to your agent: *Install the VS Code extension from `https://github.com/SKrjwsk/vscode-extension-agent-switchboard`: download `agent-switchboard-0.1.2.vsix` from the repository, install it with `code --install-extension`, then tell me to run Developer: Reload Window.*
 
 Then run **Developer: Reload Window**. Supported on macOS and Linux with POSIX shells (sh, bash, zsh); Windows is not supported.
 
